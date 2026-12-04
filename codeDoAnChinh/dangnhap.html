@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fafafa">
+    <title>Đăng nhập — Đồ Tốt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root{color-scheme:light;--paper:#fafafa;--surface:#fff;--ink:#18181b;--muted:#777982;--line:#e7e7e9;--soft:#f3f4f6;--coral:#f97316;--indigo:#6366f1}
+        :root[data-theme="dark"]{color-scheme:dark;--paper:#111318;--surface:#191c23;--ink:#f3f4f6;--muted:#a1a6b2;--line:#30343e;--soft:#20232b;--coral:#fb8b4a;--indigo:#a5a9ff}
+        *{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}.page{min-height:100vh;display:grid;grid-template-columns:minmax(360px,1fr) minmax(420px,1fr)}
+        .visual{position:relative;min-height:100vh;overflow:hidden;display:flex;align-items:flex-end;padding:52px;color:white;background:linear-gradient(145deg,#191b20 5%,#292a30 42%,#8d492d 70%,#f97316 100%)}.visual:before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(100deg,transparent 0 10px,#ffffff0c 11px,transparent 14px 24px),linear-gradient(110deg,transparent 25%,#ffad5538 64%,#ffe16c30);filter:blur(2px);animation:glow 14s ease-in-out infinite alternate}.visual:after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;right:-140px;top:8%;background:radial-gradient(circle,#ffbf5540,transparent 68%);filter:blur(16px)}@keyframes glow{to{transform:translate3d(3%,0,0);background-position:20px 0,100% 50%}}
+        .visual-content{position:relative;z-index:1;max-width:470px}.brand{display:inline-flex;align-items:center;gap:10px;font:800 22px Manrope,sans-serif;letter-spacing:-1px}.brand-mark{display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:var(--coral);color:#fff;letter-spacing:0}.visual-kicker{margin:50px 0 13px;color:#ffc08f;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.visual h1{font:800 clamp(36px,4.4vw,60px)/1.08 Manrope,sans-serif;letter-spacing:-2.8px;margin:0 0 16px}.visual p{max-width:390px;color:#e0dce0;font-size:14px;line-height:1.8;margin:0}.visual-foot{margin-top:46px;color:#ffffffaa;font-size:11px}
+        .form-side{display:grid;place-items:center;padding:38px 28px;position:relative}.toolbar{position:absolute;top:26px;right:32px;display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted)}.theme-toggle{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--ink);cursor:pointer}.theme-toggle svg{width:17px;height:17px}.card{width:min(100%,420px);padding:20px 8px}.back{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:12px;font-weight:600;margin-bottom:35px}.back:hover{color:var(--coral)}.welcome{margin:0 0 8px;font:800 32px Manrope,sans-serif;letter-spacing:-1.4px}.sub{margin:0 0 29px;color:var(--muted);font-size:13px}.field{display:block;margin:0 0 17px}.field-label{display:block;margin-bottom:8px;font-size:12px;font-weight:700}.input-wrap{height:47px;display:flex;align-items:center;border:1px solid var(--line);border-radius:11px;background:var(--surface);padding:0 13px;transition:border-color .2s,box-shadow .2s}.input-wrap:focus-within{border-color:var(--indigo);box-shadow:0 0 0 3px color-mix(in srgb,var(--indigo) 14%,transparent)}.input-wrap svg{flex:none;color:var(--muted)}.input-wrap input{width:100%;height:100%;border:0;outline:0;background:transparent;color:var(--ink);padding:0 0 0 10px;font-size:13px}.input-wrap input::placeholder{color:#9699a2}.show-password{border:0;background:none;color:var(--muted);font-size:11px;cursor:pointer;padding:6px}.form-options{display:flex;align-items:center;justify-content:space-between;margin:2px 0 22px;font-size:11px}.remember{display:flex;align-items:center;gap:7px;color:var(--muted)}.remember input{accent-color:var(--coral)}.forgot{color:var(--indigo);font-weight:700}.submit{width:100%;height:47px;border:0;border-radius:11px;background:var(--coral);color:white;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px #f9731629;transition:transform .2s,filter .2s}.submit:hover{transform:translateY(-2px);filter:brightness(.96)}.divider{display:flex;align-items:center;gap:13px;color:var(--muted);font-size:10px;margin:23px 0}.divider:before,.divider:after{content:"";height:1px;flex:1;background:var(--line)}.social{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.social:hover{border-color:var(--muted)}.signup{text-align:center;color:var(--muted);font-size:12px;margin:25px 0 0}.signup a{color:var(--coral);font-weight:800}.terms{text-align:center;color:var(--muted);font-size:10px;line-height:1.7;margin:21px auto 0;max-width:330px}.terms a{text-decoration:underline;text-underline-offset:2px}.notice{display:none;padding:11px 13px;border-radius:9px;background:#ecfdf3;color:#18794e;font-size:12px;margin:0 0 16px}.notice.visible{display:block}:root[data-theme="dark"] .notice{background:#183529;color:#9ce0b9}
+        @media(max-width:760px){.page{grid-template-columns:1fr}.visual{min-height:250px;padding:27px 25px 30px}.visual:after{width:260px;height:260px;right:-80px;top:-50px}.visual .brand{font-size:19px}.visual-kicker{margin:25px 0 8px;font-size:9px}.visual h1{font-size:34px;letter-spacing:-1.6px;margin-bottom:8px}.visual p{font-size:12px;max-width:420px}.visual-foot{display:none}.form-side{padding:25px 22px 40px;align-items:start}.toolbar{top:19px;right:20px}.card{padding:26px 0 0;max-width:430px}.back{margin-bottom:27px}.welcome{font-size:29px}.sub{margin-bottom:23px}}
+        @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+    </style>
+</head>
+<body>
+    <main class="page">
+        <aside class="visual" aria-label="Đồ Tốt">
+            <div class="visual-content">
+                <a class="brand" href="index.html"><span class="brand-mark">Đ</span>Đồ Tốt</a>
+                <p class="visual-kicker">Chạm vào công nghệ</p>
+                <h1>Chọn điều tốt.<br>Dùng mỗi ngày.</h1>
+                <p>Đăng nhập để theo dõi đơn hàng, lưu sản phẩm yêu thích và nhận những ưu đãi dành riêng cho bạn.</p>
+                <div class="visual-foot">Chọn kỹ · Dùng lâu · Vui nhiều</div>
+            </div>
+        </aside>
+        <section class="form-side" aria-labelledby="login-title">
+            <div class="toolbar"><span>Giao diện</span><button class="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg></button></div>
+            <div class="card">
+                <a class="back" href="index.html"><span aria-hidden="true">←</span> Quay lại cửa hàng</a>
+                <h2 class="welcome" id="login-title">Chào mừng trở lại</h2>
+                <p class="sub">Đăng nhập vào tài khoản Đồ Tốt của bạn.</p>
+                <div class="notice" role="status" aria-live="polite"></div>
+                <form id="login-form">
+                    <label class="field"><span class="field-label">Email hoặc số điện thoại</span><span class="input-wrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><input type="text" name="username" autocomplete="username" placeholder="ban@example.com" required></span></label>
+                    <label class="field"><span class="field-label">Mật khẩu</span><span class="input-wrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="password" type="password" name="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required minlength="6"><button class="show-password" type="button" aria-label="Hiện mật khẩu">Hiện</button></span></label>
+                    <div class="form-options"><label class="remember"><input type="checkbox" name="remember"> Ghi nhớ đăng nhập</label><a class="forgot" href="#forgot">Quên mật khẩu?</a></div>
+                    <button class="submit" type="submit">Đăng nhập</button>
+                </form>
+                <div class="divider">hoặc tiếp tục với</div>
+                <button class="social" type="button">G&nbsp; Tiếp tục với Google</button>
+                <p class="signup">Chưa có tài khoản? <a href="#register">Tạo tài khoản</a></p>
+                <p class="terms">Bằng việc tiếp tục, bạn đồng ý với <a href="#terms">Điều khoản sử dụng</a> và <a href="#privacy">Chính sách bảo mật</a> của Đồ Tốt.</p>
+            </div>
+        </section>
+    </main>
+    <script>
+        const themeToggle = document.querySelector(".theme-toggle");
+        const savedTheme = localStorage.getItem("do-tot-theme");
+        if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
+        const updateThemeToggle = () => {
+            const isDark = document.documentElement.dataset.theme === "dark";
+            themeToggle.setAttribute("aria-pressed", String(isDark));
+            themeToggle.setAttribute("aria-label", isDark ? "Bật giao diện sáng" : "Bật giao diện tối");
+            themeToggle.title = isDark ? "Bật giao diện sáng" : "Bật giao diện tối";
+            document.querySelector('meta[name="theme-color"]').content = isDark ? "#111318" : "#fafafa";
+        };
+        updateThemeToggle();
+        themeToggle.addEventListener("click", () => {
+            const isDark = document.documentElement.dataset.theme !== "dark";
+            document.documentElement.dataset.theme = isDark ? "dark" : "light";
+            localStorage.setItem("do-tot-theme", isDark ? "dark" : "light");
+            updateThemeToggle();
+        });
+        document.querySelector(".show-password").addEventListener("click", (event) => {
+            const password = document.querySelector("#password");
+            const visible = password.type === "password";
+            password.type = visible ? "text" : "password";
+            event.currentTarget.textContent = visible ? "Ẩn" : "Hiện";
+            event.currentTarget.setAttribute("aria-label", visible ? "Ẩn mật khẩu" : "Hiện mật khẩu");
+        });
+        document.querySelector("#login-form").addEventListener("submit", (event) => {
+            event.preventDefault();
+            const notice = document.querySelector(".notice");
+            notice.textContent = "Giao diện đăng nhập đã sẵn sàng. Chức năng xác thực cần được kết nối với máy chủ.";
+            notice.classList.add("visible");
+        });
+    </script>
+</body>
+</html>

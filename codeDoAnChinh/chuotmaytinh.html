@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fafafa">
+    <title>Chuột máy tính — Đồ Tốt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root{color-scheme:light;--paper:#fafafa;--surface:#fff;--ink:#18181b;--muted:#777982;--line:#e7e7e9;--soft:#f3f4f6;--coral:#f97316;--indigo:#6366f1}
+        :root[data-theme="dark"]{color-scheme:dark;--paper:#111318;--surface:#191c23;--ink:#f3f4f6;--muted:#a1a6b2;--line:#30343e;--soft:#20232b;--coral:#fb8b4a;--indigo:#a5a9ff}
+        *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1200px,calc(100% - 48px));margin:auto}.topline{background:var(--ink);color:white;text-align:center;padding:9px 15px;font-size:11px}.topline strong{color:#ff9a57}header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;gap:30px}.brand{display:flex;align-items:center;gap:9px;font:800 22px Manrope,sans-serif;letter-spacing:-1px;white-space:nowrap}.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--coral);color:white;display:grid;place-items:center}.nav-links{display:flex;gap:23px;font-size:12px;font-weight:600;color:var(--muted)}.nav-links a:hover{color:var(--coral)}.nav-actions{margin-left:auto;display:flex;align-items:center;gap:14px}.icon-button,.theme-toggle{position:relative;border:0;background:transparent;color:var(--ink);padding:6px;cursor:pointer}.theme-toggle{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--surface)}.theme-toggle svg{width:17px;height:17px}.icon-button svg{display:block}.bag-count{position:absolute;right:-3px;top:-3px;min-width:15px;height:15px;padding:0 3px;border-radius:10px;background:var(--coral);color:#fff;display:grid;place-items:center;font-size:9px}.crumb{padding:22px 0 0;color:var(--muted);font-size:11px}.crumb a:hover{color:var(--coral)}.crumb span{margin:0 8px;color:#b0b2b9}.hero{margin:18px auto 28px;min-height:176px;border-radius:22px;padding:31px 38px;position:relative;overflow:hidden;color:white;background:linear-gradient(110deg,#191b20 5%,#292a30 45%,#8d492d 73%,#f97316 100%)}.hero:after{content:"";position:absolute;right:8%;top:-110px;width:350px;height:350px;border-radius:50%;border:1px solid #ffffff28;box-shadow:0 0 0 28px #ffffff0c,0 0 0 58px #ffffff08}.hero-kicker{color:#ffb27d;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h1{font:800 clamp(30px,4vw,42px)/1.1 Manrope,sans-serif;letter-spacing:-1.8px;margin:10px 0 8px}.hero p{font-size:12px;color:#e3d8d2;margin:0}.hero-count{position:absolute;z-index:1;right:38px;bottom:32px;color:#fff9;font-size:11px}.catalog{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding-bottom:70px}.filters{align-self:start;position:sticky;top:94px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:19px}.filters h2{font:800 15px Manrope,sans-serif;margin:0 0 17px}.filter-group{padding:16px 0;border-top:1px solid var(--line)}.filter-group h3{font-size:11px;margin:0 0 12px}.check-list{display:grid;gap:11px}.check-label{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:11px;cursor:pointer}.check-label input{width:14px;height:14px;margin:0;accent-color:var(--coral)}.check-label span:last-child{margin-left:auto;font-size:10px;color:#9a9ca4}.clear-filters{border:0;padding:0;background:none;color:var(--coral);font-size:10px;font-weight:700;cursor:pointer}.catalog-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:17px}.catalog-head h2{font:800 22px Manrope,sans-serif;letter-spacing:-.7px;margin:0 0 5px}.catalog-head p{font-size:11px;color:var(--muted);margin:0}.sort{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:10px;white-space:nowrap}.sort select{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font-size:10px}.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.product-card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:9px;position:relative;transition:transform .2s,box-shadow .2s}.product-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #18181b12}.product-visual{height:190px;position:relative;border-radius:11px;overflow:hidden;background:var(--soft)}.product-visual img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.tag{position:absolute;top:9px;left:9px;padding:5px 7px;border-radius:6px;background:var(--surface);color:var(--coral);font-size:8px;font-weight:800}.favorite{position:absolute;right:8px;top:8px;width:28px;height:28px;border:0;border-radius:50%;background:#ffffffd9;color:#26272b;font-size:16px;cursor:pointer}.product-info{padding:11px 3px 3px}.brand-name{font-size:9px;color:var(--muted);font-weight:700;letter-spacing:.05em;text-transform:uppercase}.product-info h3{font-size:12px;line-height:1.45;margin:5px 0 7px;min-height:34px}.rating{color:#e9a325;font-size:9px;letter-spacing:.5px}.rating span{color:var(--muted);letter-spacing:0;margin-left:4px}.price-line{display:flex;align-items:baseline;gap:7px;margin-top:7px}.price{font-size:14px;font-weight:800}.old-price{font-size:9px;color:#999;text-decoration:line-through}.spec{display:block;margin-top:8px;font-size:9px;color:var(--indigo);font-weight:700}.add-cart{float:right;width:30px;height:30px;border:0;border-radius:9px;background:var(--ink);color:white;font-size:17px;cursor:pointer}.add-cart:hover{background:var(--coral)}:root[data-theme="dark"] .product-card{background:var(--surface);border-color:var(--line)}:root[data-theme="dark"] .product-visual img{mix-blend-mode:screen}:root[data-theme="dark"] .favorite{background:#30343ecc;color:#f3f4f6}:root[data-theme="dark"] .add-cart{background:#30343e;color:#ffad7b;border:1px solid #454a56}:root[data-theme="dark"] .add-cart:hover{background:var(--coral);color:#17191e;border-color:var(--coral)}.empty-results{grid-column:1/-1;padding:45px 15px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:12px}.mobile-filter-title{display:none}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:10px}.footer-row{display:flex;justify-content:space-between;gap:12px}
+        .price-filter{display:grid;gap:9px}.price-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.price-field span{display:block;margin-bottom:5px;color:var(--muted);font-size:9px}.price-field input{width:100%;height:34px;border:1px solid var(--line);border-radius:7px;padding:0 8px;background:var(--surface);color:var(--ink);font-size:10px}.price-field input:focus{outline:2px solid color-mix(in srgb,var(--indigo) 35%,transparent);border-color:var(--indigo)}.price-hint{margin:0;color:var(--muted);font-size:9px}
+        @media(max-width:980px){.nav{gap:18px}.nav-links{gap:13px}.catalog{grid-template-columns:190px minmax(0,1fr);gap:16px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-visual{height:210px}}
+        @media(max-width:620px){.wrap{width:calc(100% - 30px)}.topline{font-size:9px}.nav{height:62px;gap:10px}.brand{font-size:19px}.brand-mark{width:30px;height:30px}.nav-links{display:none}.nav-actions{gap:7px}.crumb{padding-top:16px}.hero{margin-top:13px;padding:25px 23px;min-height:155px}.hero:after{right:-105px}.hero h1{font-size:30px}.hero-count{right:22px;bottom:18px;font-size:9px}.catalog{display:block}.filters{position:static;margin-bottom:20px;padding:14px}.filters h2{margin-bottom:10px}.mobile-filter-title{display:block}.filters-content{display:flex;gap:18px;overflow:auto;padding-bottom:2px}.filter-group{border:0;min-width:max-content;padding:7px 0}.filter-group h3{margin-bottom:8px}.check-list{display:flex;gap:12px}.check-label{white-space:nowrap}.clear-filters{align-self:center;white-space:nowrap}.catalog-head{align-items:center}.catalog-head h2{font-size:19px}.catalog-head p{font-size:9px}.sort{font-size:0}.sort select{font-size:9px}.product-grid{gap:10px}.product-visual{height:155px}.product-card{padding:7px}.product-info{padding-top:9px}.product-info h3{font-size:10px;min-height:30px}.price{font-size:12px}.add-cart{width:27px;height:27px}.footer-row{font-size:9px}}
+        @media(max-width:380px){.product-visual{height:130px}.hero-count{position:static;display:block;margin-top:13px}}
+    </style>
+</head>
+<body>
+    <div class="topline">Ưu đãi công nghệ mỗi ngày <span>·</span> Miễn phí giao hàng cho đơn từ 1 triệu <strong>Xem ngay →</strong></div>
+    <header><div class="wrap nav"><a class="brand" href="index.html"><span class="brand-mark">Đ</span>Đồ Tốt</a><nav class="nav-links" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="index.html#categories">Danh mục</a><a href="index.html#products">Sản phẩm</a></nav><div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg></button><a class="icon-button" href="dangnhap.html" aria-label="Đăng nhập tài khoản"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><a class="icon-button" href="giohang.html" aria-label="Mở giỏ hàng"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg><span class="bag-count">0</span></a></div></div></header>
+    <main class="wrap">
+        <div class="crumb"><a href="index.html">Trang chủ</a><span>/</span><a href="index.html#categories">Danh mục</a><span>/</span>Chuột máy tính</div>
+        <section class="hero"><div class="hero-kicker">Chọn đúng chuột · Nâng tầm trải nghiệm</div><h1>Chuột máy tính</h1><p>Từ làm việc hằng ngày đến những trận game tốc độ cao.</p><span class="hero-count">Chính hãng · Bảo hành đầy đủ</span></section>
+        <section class="catalog" aria-label="Danh mục chuột máy tính">
+            <aside class="filters"><h2>Bộ lọc sản phẩm</h2><div class="filters-content"><div class="filter-group"><h3>Thương hiệu</h3><div class="check-list" id="brand-filters"></div></div><div class="filter-group"><h3>Danh mục</h3><div class="check-list"><label class="check-label"><input type="checkbox" name="type" value="Văn phòng"> Chuột văn phòng</label><label class="check-label"><input type="checkbox" name="type" value="Gaming"> Chuột gaming</label></div></div><div class="filter-group"><h3>Khoảng giá (đồng)</h3><div class="price-filter"><div class="price-fields"><label class="price-field"><span>Giá từ</span><input id="price-min" type="number" min="0" step="50000" inputmode="numeric" placeholder="500000" aria-label="Giá tối thiểu"></label><label class="price-field"><span>Đến</span><input id="price-max" type="number" min="0" step="50000" inputmode="numeric" placeholder="1000000" aria-label="Giá tối đa"></label></div><p class="price-hint">Nhập mức giá muốn tìm</p></div></div><button class="clear-filters" id="clear-filters" type="button">Xóa bộ lọc</button></div></aside>
+            <div><div class="catalog-head"><div><h2>Tất cả chuột</h2><p id="result-count">Đang hiển thị sản phẩm</p></div><label class="sort">Sắp xếp <select id="sort"><option value="featured">Nổi bật</option><option value="price-asc">Giá thấp đến cao</option><option value="price-desc">Giá cao đến thấp</option><option value="rating">Đánh giá cao</option></select></label></div><div class="product-grid" id="product-grid"></div></div>
+        </section>
+    </main>
+    <footer><div class="wrap footer-row"><span>© 2025 Đồ Tốt. Chọn kỹ, dùng lâu, vui nhiều.</span><span>Thanh toán an toàn · Giao hàng toàn quốc</span></div></footer>
+    <script>
+        const products = [
+            {brand:"Logitech",name:"Logitech MX Master 3S",price:2490000,oldPrice:2990000,tag:"VĂN PHÒNG",rating:4.9,reviews:128,type:"Văn phòng",image:"photo-1722437697582-18710e8ebda9"},
+            {brand:"Logitech",name:"Logitech G Pro X Superlight 2",price:3990000,oldPrice:4490000,tag:"BÁN CHẠY",rating:4.9,reviews:108,type:"Gaming",image:"photo-1615663245857-ac93bb7c39e7"},
+            {brand:"Razer",name:"Razer DeathAdder V3 Pro",price:3490000,oldPrice:3990000,tag:"GAMING",rating:4.8,reviews:94,type:"Gaming",image:"photo-1527864550417-7fd91fc51a46"},
+            {brand:"Corsair",name:"Corsair M75 RGB Wireless",price:2690000,oldPrice:0,tag:"GAMING",rating:4.7,reviews:41,type:"Gaming",image:"photo-1527814050087-3793815479db"},
+            {brand:"HyperX",name:"HyperX Pulsefire Haste 2 Wireless",price:2290000,oldPrice:2690000,tag:"-15%",rating:4.7,reviews:66,type:"Gaming",image:"photo-1615663245857-ac93bb7c39e7"},
+            {brand:"Dareu",name:"Dareu A950 Pro 4K",price:1190000,oldPrice:1490000,tag:"-20%",rating:4.6,reviews:57,type:"Gaming",image:"photo-1527864550417-7fd91fc51a46"},
+            {brand:"VGN",name:"VGN Dragonfly F1 Pro Max",price:1390000,oldPrice:1690000,tag:"HOT",rating:4.9,reviews:86,type:"Gaming",image:"photo-1527814050087-3793815479db"},
+            {brand:"VGN",name:"VGN Dragonfly R1 Pro Max",price:1090000,oldPrice:1290000,tag:"BÁN CHẠY",rating:4.8,reviews:74,type:"Gaming",image:"photo-1615663245857-ac93bb7c39e7"},
+            {brand:"ATK/VXE",name:"ATK X1 Pro Max",price:1690000,oldPrice:1990000,tag:"4K DONGLE",rating:4.8,reviews:62,type:"Gaming",image:"photo-1527864550417-7fd91fc51a46"},
+            {brand:"ATK/VXE",name:"VXE R1 Pro Max",price:1290000,oldPrice:1590000,tag:"SIÊU NHẸ",rating:4.8,reviews:91,type:"Gaming",image:"photo-1527814050087-3793815479db"},
+            {brand:"Lamzu",name:"Lamzu Atlantis Mini 4K",price:2790000,oldPrice:3190000,tag:"4K DONGLE",rating:4.9,reviews:48,type:"Gaming",image:"photo-1615663245857-ac93bb7c39e7"},
+            {brand:"Lamzu",name:"Lamzu Maya X",price:3290000,oldPrice:0,tag:"MỚI",rating:4.8,reviews:29,type:"Gaming",image:"photo-1527864550417-7fd91fc51a46"},
+            {brand:"Attack Shark",name:"Attack Shark X3 Pro",price:890000,oldPrice:1090000,tag:"GIÁ TỐT",rating:4.7,reviews:113,type:"Gaming",image:"photo-1527814050087-3793815479db"},
+            {brand:"Attack Shark",name:"Attack Shark R6",price:1590000,oldPrice:1890000,tag:"MỚI",rating:4.6,reviews:36,type:"Gaming",image:"photo-1615663245857-ac93bb7c39e7"},
+            {brand:"Dareu",name:"Dareu LM115G Wireless",price:329000,oldPrice:399000,tag:"VĂN PHÒNG",rating:4.5,reviews:52,type:"Văn phòng",image:"photo-1527864550417-7fd91fc51a46"}
+        ];
+        const formatPrice = (value) => `${new Intl.NumberFormat("vi-VN").format(value)}đ`;
+        const grid = document.querySelector("#product-grid");
+        const brandFilters = document.querySelector("#brand-filters");
+        const brands = [...new Set(products.map((product) => product.brand))];
+        brands.forEach((brand) => {
+            const label = document.createElement("label");
+            label.className = "check-label";
+            label.innerHTML = `<input type="checkbox" name="brand" value="${brand}"><span>${brand}</span><span>${products.filter((product) => product.brand === brand).length}</span>`;
+            brandFilters.append(label);
+        });
+        const filters = document.querySelector(".filters");
+        function renderProducts() {
+            const selectedBrands = [...document.querySelectorAll('input[name="brand"]:checked')].map((input) => input.value);
+            const selectedTypes = [...document.querySelectorAll('input[name="type"]:checked')].map((input) => input.value);
+            const minValue = document.querySelector("#price-min").value;
+            const maxValue = document.querySelector("#price-max").value;
+            const minPrice = minValue === "" ? 0 : Number(minValue);
+            const maxPrice = maxValue === "" ? Infinity : Number(maxValue);
+            const sort = document.querySelector("#sort").value;
+            let visible = products.filter((product) => (!selectedBrands.length || selectedBrands.includes(product.brand)) && (!selectedTypes.length || selectedTypes.includes(product.type)) && product.price >= minPrice && product.price <= maxPrice);
+            if (sort === "price-asc") visible.sort((a, b) => a.price - b.price);
+            if (sort === "price-desc") visible.sort((a, b) => b.price - a.price);
+            if (sort === "rating") visible.sort((a, b) => b.rating - a.rating);
+            document.querySelector("#result-count").textContent = `Đang hiển thị ${visible.length} sản phẩm`;
+            grid.replaceChildren();
+            if (!visible.length) {
+                const empty = document.createElement("div");
+                empty.className = "empty-results";
+                empty.textContent = "Không tìm thấy chuột phù hợp với bộ lọc đã chọn.";
+                grid.append(empty);
+                return;
+            }
+            visible.forEach((product) => {
+                const card = document.createElement("article");
+                card.className = "product-card";
+                card.innerHTML = `<div class="product-visual"><span class="tag">${product.tag}</span><button class="favorite" type="button" aria-label="Yêu thích">♡</button><img src="https://images.unsplash.com/${product.image}?auto=format&fit=crop&w=600&q=80" alt="Chuột máy tính ${product.brand}" loading="lazy"></div><div class="product-info"><span class="brand-name">${product.brand} · ${product.type === "Gaming" ? "Gaming" : "Văn phòng"} · Không dây</span><h3>${product.name}</h3><div class="rating">★★★★★ <span>${product.rating} (${product.reviews})</span></div><div class="price-line"><span class="price">${formatPrice(product.price)}</span>${product.oldPrice ? `<span class="old-price">${formatPrice(product.oldPrice)}</span>` : ""}</div><span class="spec">Bảo hành chính hãng · Trả góp 0%</span><button class="add-cart" type="button" aria-label="Thêm ${product.name} vào giỏ">+</button></div>`;
+                card.dataset.name = product.name;
+                card.dataset.price = String(product.price);
+                card.dataset.image = `https://images.unsplash.com/${product.image}?auto=format&fit=crop&w=600&q=80`;
+                grid.append(card);
+            });
+        }
+        filters.addEventListener("change", renderProducts);
+        document.querySelector("#sort").addEventListener("change", renderProducts);
+        document.querySelectorAll("#price-min, #price-max").forEach((input) => input.addEventListener("input", renderProducts));
+        document.querySelector("#clear-filters").addEventListener("click", () => {
+            filters.querySelectorAll('input[type="checkbox"]').forEach((input) => { input.checked = false; });
+            document.querySelector("#price-min").value = "";
+            document.querySelector("#price-max").value = "";
+            renderProducts();
+        });
+        grid.addEventListener("click", (event) => {
+            const addButton = event.target.closest(".add-cart");
+            const favorite = event.target.closest(".favorite");
+            if (favorite) {
+                favorite.textContent = favorite.textContent === "♡" ? "♥" : "♡";
+                favorite.style.color = favorite.textContent === "♥" ? "var(--coral)" : "";
+                return;
+            }
+            if (!addButton) return;
+            const card = addButton.closest(".product-card");
+            const cart = JSON.parse(localStorage.getItem("do-tot-cart") || "[]");
+            const item = cart.find((entry) => entry.name === card.dataset.name);
+            if (item) item.quantity += 1;
+            else cart.push({name:card.dataset.name,price:Number(card.dataset.price),image:card.dataset.image,quantity:1});
+            localStorage.setItem("do-tot-cart", JSON.stringify(cart));
+            updateCartCount();
+            addButton.textContent = "✓";
+            window.setTimeout(() => { addButton.textContent = "+"; }, 800);
+        });
+        function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem("do-tot-cart") || "[]");
+            document.querySelector(".bag-count").textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+        }
+        const themeToggle = document.querySelector(".theme-toggle");
+        const savedTheme = localStorage.getItem("do-tot-theme");
+        if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
+        function updateThemeToggle() {
+            const isDark = document.documentElement.dataset.theme === "dark";
+            themeToggle.setAttribute("aria-pressed", String(isDark));
+            themeToggle.setAttribute("aria-label", isDark ? "Bật giao diện sáng" : "Bật giao diện tối");
+            themeToggle.title = isDark ? "Bật giao diện sáng" : "Bật giao diện tối";
+            document.querySelector('meta[name="theme-color"]').content = isDark ? "#111318" : "#fafafa";
+        }
+        updateThemeToggle();
+        themeToggle.addEventListener("click", () => {
+            const isDark = document.documentElement.dataset.theme !== "dark";
+            document.documentElement.dataset.theme = isDark ? "dark" : "light";
+            localStorage.setItem("do-tot-theme", isDark ? "dark" : "light");
+            updateThemeToggle();
+        });
+        updateCartCount();
+        renderProducts();
+    </script>
+</body>
+</html>

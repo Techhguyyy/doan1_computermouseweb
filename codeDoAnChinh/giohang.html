@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fafafa">
+    <title>Giỏ hàng — Đồ Tốt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root{color-scheme:light;--paper:#fafafa;--surface:#fff;--ink:#18181b;--muted:#777982;--line:#e7e7e9;--soft:#f3f4f6;--coral:#f97316;--indigo:#6366f1}
+        :root[data-theme="dark"]{color-scheme:dark;--paper:#111318;--surface:#191c23;--ink:#f3f4f6;--muted:#a1a6b2;--line:#30343e;--soft:#20232b;--coral:#fb8b4a;--indigo:#a5a9ff}
+        *{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.topline{padding:9px 16px;text-align:center;background:var(--ink);color:#fff;font-size:11px}.topline strong{color:#ff9a57}header{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font:800 22px Manrope,sans-serif;letter-spacing:-1px}.brand-mark{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--coral);color:#fff}.nav-right{display:flex;align-items:center;gap:18px}.back{font-size:12px;color:var(--muted);font-weight:600}.back:hover{color:var(--coral)}.theme-toggle{width:35px;height:35px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--ink);cursor:pointer}.theme-toggle svg{width:17px;height:17px}.main{padding:50px 0 80px}.heading{margin-bottom:27px}.eyebrow{color:var(--coral);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.heading h1{font:800 clamp(30px,4vw,42px)/1.1 Manrope,sans-serif;letter-spacing:-1.7px;margin:9px 0}.heading p{color:var(--muted);font-size:13px;margin:0}.layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;align-items:start}.items,.summary{background:var(--surface);border:1px solid var(--line);border-radius:18px}.items{padding:0 20px}.items-head{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font-size:12px;font-weight:800}.items-head span:last-child{color:var(--muted);font-weight:500}.cart-item{display:grid;grid-template-columns:88px minmax(0,1fr) auto;align-items:center;gap:15px;padding:17px 0;border-bottom:1px solid var(--line)}.cart-item:last-child{border-bottom:0}.item-image{width:88px;height:82px;border-radius:12px;object-fit:cover;background:var(--soft)}.item-info h2{font-size:13px;margin:0 0 7px}.item-info p{font-size:10px;color:var(--muted);margin:0}.item-price{font-size:13px;font-weight:800;margin-top:8px}.item-controls{display:flex;align-items:center;gap:9px}.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px;height:31px}.qty button{width:30px;height:29px;border:0;background:transparent;color:var(--ink);cursor:pointer}.qty button:hover{color:var(--coral)}.qty span{min-width:22px;text-align:center;font-size:11px}.remove{border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:10px}.remove:hover{color:#ef4444}.summary{padding:20px;position:sticky;top:90px}.summary h2{font:800 17px Manrope,sans-serif;margin:0 0 18px}.summary-row{display:flex;justify-content:space-between;gap:12px;margin:13px 0;color:var(--muted);font-size:12px}.summary-row.total{padding-top:15px;border-top:1px solid var(--line);font-size:14px;font-weight:800;color:var(--ink)}.summary-row.total strong{color:var(--coral)}.shipping-note{background:var(--soft);border-radius:9px;padding:11px 12px;margin:17px 0;color:var(--muted);font-size:10px;line-height:1.6}.checkout{width:100%;height:45px;border:0;border-radius:10px;background:var(--coral);color:white;font-size:12px;font-weight:800;cursor:pointer;transition:transform .2s,filter .2s}.checkout:hover{transform:translateY(-1px);filter:brightness(.96)}.continue{display:block;text-align:center;color:var(--muted);font-size:11px;margin-top:14px}.continue:hover{color:var(--coral)}.empty{padding:55px 25px;text-align:center}.empty-icon{width:62px;height:62px;border-radius:20px;display:grid;place-items:center;background:var(--soft);color:var(--coral);margin:0 auto 16px}.empty-icon svg{width:28px;height:28px}.empty h2{font:800 19px Manrope,sans-serif;margin:0 0 8px}.empty p{font-size:12px;color:var(--muted);margin:0 0 20px}.empty a{display:inline-flex;padding:12px 17px;border-radius:10px;background:var(--coral);color:#fff;font-size:11px;font-weight:800}.notice{display:none;margin-top:13px;color:var(--muted);font-size:10px;line-height:1.5}.notice.visible{display:block}footer{padding:20px 0;border-top:1px solid var(--line);color:var(--muted);font-size:10px}.footer-row{display:flex;justify-content:space-between;gap:15px}
+        @media(max-width:760px){.wrap{width:calc(100% - 30px)}.main{padding:32px 0 55px}.layout{grid-template-columns:1fr}.summary{position:static}.items{padding:0 13px}.cart-item{grid-template-columns:68px minmax(0,1fr);gap:11px}.item-image{width:68px;height:68px}.item-controls{grid-column:2;justify-content:space-between}.heading{margin-bottom:20px}.heading p{font-size:12px}}
+        @media(max-width:390px){.back{font-size:10px}.nav-right{gap:10px}.cart-item{grid-template-columns:58px minmax(0,1fr)}.item-image{width:58px;height:62px}.remove{font-size:9px}}
+    </style>
+</head>
+<body>
+    <div class="topline">Ưu đãi công nghệ mỗi ngày <span> · </span> Miễn phí giao hàng cho đơn từ 1 triệu <strong>Xem ngay →</strong></div>
+    <header><div class="wrap nav"><a class="brand" href="index.html"><span class="brand-mark">Đ</span>Đồ Tốt</a><div class="nav-right"><a class="back" href="index.html">← Tiếp tục mua sắm</a><button class="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg></button></div></div></header>
+    <main class="wrap main">
+        <div class="heading"><span class="eyebrow">Góc chọn đồ của bạn</span><h1>Giỏ hàng</h1><p>Kiểm tra sản phẩm và số lượng trước khi đặt hàng.</p></div>
+        <div class="layout"><section class="items" aria-label="Sản phẩm trong giỏ"><div class="items-head"><span>Sản phẩm của bạn</span><span id="item-count">0 sản phẩm</span></div><div id="cart-items"></div></section><aside class="summary"><h2>Tóm tắt đơn hàng</h2><div class="summary-row"><span>Tạm tính</span><span id="subtotal">0đ</span></div><div class="summary-row"><span>Phí vận chuyển</span><span id="shipping">Miễn phí</span></div><div class="summary-row total"><span>Tổng cộng</span><strong id="total">0đ</strong></div><div class="shipping-note">Phí giao hàng miễn phí cho đơn từ 1.000.000đ. Đơn hàng được đóng gói cẩn thận và giao tận nơi.</div><button class="checkout" id="checkout" type="button">Tiến hành thanh toán</button><p class="notice" id="notice" role="status" aria-live="polite"></p><a class="continue" href="index.html">← Tiếp tục mua sắm</a></aside></div>
+    </main>
+    <footer><div class="wrap footer-row"><span>© 2025 Đồ Tốt. Chọn kỹ, dùng lâu, vui nhiều.</span><span>Thanh toán an toàn · Giao hàng toàn quốc</span></div></footer>
+    <script>
+        const cartKey = "do-tot-cart";
+        const readCart = () => JSON.parse(localStorage.getItem(cartKey) || "[]");
+        const formatPrice = (value) => `${new Intl.NumberFormat("vi-VN").format(value)}đ`;
+        const itemsEl = document.querySelector("#cart-items");
+        const notice = document.querySelector("#notice");
+        function renderCart() {
+            const cart = readCart();
+            const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const subtotal = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+            document.querySelector("#item-count").textContent = `${count} sản phẩm`;
+            document.querySelector("#subtotal").textContent = formatPrice(subtotal);
+            document.querySelector("#total").textContent = formatPrice(subtotal);
+            document.querySelector("#shipping").textContent = subtotal >= 1000000 || subtotal === 0 ? "Miễn phí" : "Tính khi thanh toán";
+            itemsEl.replaceChildren();
+            if (!cart.length) {
+                const empty = document.createElement("div");
+                empty.className = "empty";
+                empty.innerHTML = '<div class="empty-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg></div><h2>Giỏ hàng đang trống</h2><p>Thêm món đồ bạn thích, chúng sẽ xuất hiện ở đây.</p><a href="index.html#products">Khám phá sản phẩm</a>';
+                itemsEl.append(empty);
+                return;
+            }
+            cart.forEach((item) => {
+                const row = document.createElement("article");
+                row.className = "cart-item";
+                const image = document.createElement("img");
+                image.className = "item-image";
+                image.src = item.image;
+                image.alt = item.name;
+                const info = document.createElement("div");
+                info.className = "item-info";
+                const title = document.createElement("h2");
+                title.textContent = item.name;
+                const description = document.createElement("p");
+                description.textContent = "Sản phẩm chính hãng · Bảo hành đầy đủ";
+                const price = document.createElement("div");
+                price.className = "item-price";
+                price.textContent = formatPrice(item.price);
+                info.append(title, description, price);
+                const controls = document.createElement("div");
+                controls.className = "item-controls";
+                const quantity = document.createElement("div");
+                quantity.className = "qty";
+                quantity.innerHTML = `<button type="button" data-action="decrease" aria-label="Giảm số lượng">−</button><span>${item.quantity}</span><button type="button" data-action="increase" aria-label="Tăng số lượng">+</button>`;
+                const remove = document.createElement("button");
+                remove.className = "remove";
+                remove.type = "button";
+                remove.dataset.action = "remove";
+                remove.textContent = "Xóa";
+                controls.append(quantity, remove);
+                row.append(image, info, controls);
+                itemsEl.append(row);
+                row.dataset.name = item.name;
+            });
+        }
+        itemsEl.addEventListener("click", (event) => {
+            const action = event.target.closest("[data-action]")?.dataset.action;
+            if (!action) return;
+            const name = event.target.closest(".cart-item").dataset.name;
+            let cart = readCart();
+            const item = cart.find((product) => product.name === name);
+            if (action === "increase" && item) item.quantity += 1;
+            if (action === "decrease" && item) item.quantity -= 1;
+            if (action === "remove" || (item && item.quantity <= 0)) cart = cart.filter((product) => product.name !== name);
+            localStorage.setItem(cartKey, JSON.stringify(cart));
+            renderCart();
+        });
+        document.querySelector("#checkout").addEventListener("click", () => {
+            notice.textContent = readCart().length ? "Bước thanh toán sẽ khả dụng khi cửa hàng được kết nối với hệ thống đặt hàng." : "Giỏ hàng đang trống. Hãy chọn sản phẩm trước khi thanh toán.";
+            notice.classList.add("visible");
+        });
+        const themeToggle = document.querySelector(".theme-toggle");
+        const savedTheme = localStorage.getItem("do-tot-theme");
+        if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
+        function updateThemeToggle() {
+            const isDark = document.documentElement.dataset.theme === "dark";
+            themeToggle.setAttribute("aria-pressed", String(isDark));
+            themeToggle.setAttribute("aria-label", isDark ? "Bật giao diện sáng" : "Bật giao diện tối");
+            themeToggle.title = isDark ? "Bật giao diện sáng" : "Bật giao diện tối";
+            document.querySelector('meta[name="theme-color"]').content = isDark ? "#111318" : "#fafafa";
+        }
+        updateThemeToggle();
+        themeToggle.addEventListener("click", () => {
+            const isDark = document.documentElement.dataset.theme !== "dark";
+            document.documentElement.dataset.theme = isDark ? "dark" : "light";
+            localStorage.setItem("do-tot-theme", isDark ? "dark" : "light");
+            updateThemeToggle();
+        });
+        renderCart();
+    </script>
+</body>
+</html>
