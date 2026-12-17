@@ -2,85 +2,171 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#fafafa">
-    <title>Đăng nhập — Đồ Tốt</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F5F6F7">
+    <meta name="description" content="Đăng nhập Chuột Tốt để đồng bộ giỏ hàng, theo dõi đơn hàng và nhận ưu đãi thành viên.">
+    <title>Đăng nhập — Chuột Tốt</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root{color-scheme:light;--paper:#fafafa;--surface:#fff;--ink:#18181b;--muted:#777982;--line:#e7e7e9;--soft:#f3f4f6;--coral:#f97316;--indigo:#6366f1}
-        :root[data-theme="dark"]{color-scheme:dark;--paper:#111318;--surface:#191c23;--ink:#f3f4f6;--muted:#a1a6b2;--line:#30343e;--soft:#20232b;--coral:#fb8b4a;--indigo:#a5a9ff}
-        *{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}.page{min-height:100vh;display:grid;grid-template-columns:minmax(360px,1fr) minmax(420px,1fr)}
-        .visual{position:relative;min-height:100vh;overflow:hidden;display:flex;align-items:flex-end;padding:52px;color:white;background:linear-gradient(145deg,#191b20 5%,#292a30 42%,#8d492d 70%,#f97316 100%)}.visual:before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(100deg,transparent 0 10px,#ffffff0c 11px,transparent 14px 24px),linear-gradient(110deg,transparent 25%,#ffad5538 64%,#ffe16c30);filter:blur(2px);animation:glow 14s ease-in-out infinite alternate}.visual:after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;right:-140px;top:8%;background:radial-gradient(circle,#ffbf5540,transparent 68%);filter:blur(16px)}@keyframes glow{to{transform:translate3d(3%,0,0);background-position:20px 0,100% 50%}}
-        .visual-content{position:relative;z-index:1;max-width:470px}.brand{display:inline-flex;align-items:center;gap:10px;font:800 22px Manrope,sans-serif;letter-spacing:-1px}.brand-mark{display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:var(--coral);color:#fff;letter-spacing:0}.visual-kicker{margin:50px 0 13px;color:#ffc08f;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.visual h1{font:800 clamp(36px,4.4vw,60px)/1.08 Manrope,sans-serif;letter-spacing:-2.8px;margin:0 0 16px}.visual p{max-width:390px;color:#e0dce0;font-size:14px;line-height:1.8;margin:0}.visual-foot{margin-top:46px;color:#ffffffaa;font-size:11px}
-        .form-side{display:grid;place-items:center;padding:38px 28px;position:relative}.toolbar{position:absolute;top:26px;right:32px;display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted)}.theme-toggle{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--ink);cursor:pointer}.theme-toggle svg{width:17px;height:17px}.card{width:min(100%,420px);padding:20px 8px}.back{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:12px;font-weight:600;margin-bottom:35px}.back:hover{color:var(--coral)}.welcome{margin:0 0 8px;font:800 32px Manrope,sans-serif;letter-spacing:-1.4px}.sub{margin:0 0 29px;color:var(--muted);font-size:13px}.field{display:block;margin:0 0 17px}.field-label{display:block;margin-bottom:8px;font-size:12px;font-weight:700}.input-wrap{height:47px;display:flex;align-items:center;border:1px solid var(--line);border-radius:11px;background:var(--surface);padding:0 13px;transition:border-color .2s,box-shadow .2s}.input-wrap:focus-within{border-color:var(--indigo);box-shadow:0 0 0 3px color-mix(in srgb,var(--indigo) 14%,transparent)}.input-wrap svg{flex:none;color:var(--muted)}.input-wrap input{width:100%;height:100%;border:0;outline:0;background:transparent;color:var(--ink);padding:0 0 0 10px;font-size:13px}.input-wrap input::placeholder{color:#9699a2}.show-password{border:0;background:none;color:var(--muted);font-size:11px;cursor:pointer;padding:6px}.form-options{display:flex;align-items:center;justify-content:space-between;margin:2px 0 22px;font-size:11px}.remember{display:flex;align-items:center;gap:7px;color:var(--muted)}.remember input{accent-color:var(--coral)}.forgot{color:var(--indigo);font-weight:700}.submit{width:100%;height:47px;border:0;border-radius:11px;background:var(--coral);color:white;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px #f9731629;transition:transform .2s,filter .2s}.submit:hover{transform:translateY(-2px);filter:brightness(.96)}.divider{display:flex;align-items:center;gap:13px;color:var(--muted);font-size:10px;margin:23px 0}.divider:before,.divider:after{content:"";height:1px;flex:1;background:var(--line)}.social{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.social:hover{border-color:var(--muted)}.signup{text-align:center;color:var(--muted);font-size:12px;margin:25px 0 0}.signup a{color:var(--coral);font-weight:800}.terms{text-align:center;color:var(--muted);font-size:10px;line-height:1.7;margin:21px auto 0;max-width:330px}.terms a{text-decoration:underline;text-underline-offset:2px}.notice{display:none;padding:11px 13px;border-radius:9px;background:#ecfdf3;color:#18794e;font-size:12px;margin:0 0 16px}.notice.visible{display:block}:root[data-theme="dark"] .notice{background:#183529;color:#9ce0b9}
-        @media(max-width:760px){.page{grid-template-columns:1fr}.visual{min-height:250px;padding:27px 25px 30px}.visual:after{width:260px;height:260px;right:-80px;top:-50px}.visual .brand{font-size:19px}.visual-kicker{margin:25px 0 8px;font-size:9px}.visual h1{font-size:34px;letter-spacing:-1.6px;margin-bottom:8px}.visual p{font-size:12px;max-width:420px}.visual-foot{display:none}.form-side{padding:25px 22px 40px;align-items:start}.toolbar{top:19px;right:20px}.card{padding:26px 0 0;max-width:430px}.back{margin-bottom:27px}.welcome{font-size:29px}.sub{margin-bottom:23px}}
-        @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314161A'/%3E%3Crect x='10' y='6' width='12' height='20' rx='6' fill='none' stroke='%23F5F6F7' stroke-width='2'/%3E%3Cpath d='M16 11v4' stroke='%23F5F6F7' stroke-width='2'/%3E%3C/svg%3E">
+    <script>
+        try {
+            if (localStorage.getItem("do-tot-theme") === "dark") document.documentElement.dataset.theme = "dark";
+        } catch (error) {}
+    </script>
 </head>
 <body>
-    <main class="page">
-        <aside class="visual" aria-label="Đồ Tốt">
-            <div class="visual-content">
-                <a class="brand" href="index.html"><span class="brand-mark">Đ</span>Đồ Tốt</a>
-                <p class="visual-kicker">Chuột không dây chính hãng</p>
-                <h1>Chọn chuột tốt.<br>Click mỗi ngày.</h1>
-                <p>Đăng nhập để theo dõi đơn hàng chuột, lưu sản phẩm yêu thích và nhận những ưu đãi dành riêng cho bạn.</p>
-                <div class="visual-foot">Văn phòng · Gaming · Chính hãng 100%</div>
+    <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.2 16.2 4.3 4.3"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="m3.8 7.1 7.3 5.5a1.5 1.5 0 0 0 1.8 0l7.3-5.5"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="10.5" rx="2.2"/><path d="M8.2 10V7.6a3.8 3.8 0 0 1 7.6 0V10"/></symbol>
+        <symbol id="i-bag" viewBox="0 0 24 24"><path d="M3.5 7.5h17l-1.3 12a2 2 0 0 1-2 1.8H6.8a2 2 0 0 1-2-1.8z"/><path d="M8.5 7.5V6a3.5 3.5 0 0 1 7 0v1.5"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.4 15.2A8.5 8.5 0 0 1 8.8 3.6a8.5 8.5 0 1 0 11.6 11.6Z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 4.5 4.5L19.5 6.5"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.2S4.3 15.6 4.3 10.4A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.7 3.4c0 5.2-7.7 9.8-7.7 9.8Z"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.4 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+        <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.8 6.5h11.4v10.2H2.8z"/><path d="M14.2 9.8h3.6l3.4 3.4v3.5h-7"/><circle cx="6.6" cy="18.2" r="1.6"/><circle cx="17.2" cy="18.2" r="1.6"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21s7.6-3.7 7.6-10.2V5.3L12 2.4 4.4 5.3v5.5C4.4 17.3 12 21 12 21Z"/><path d="m8.8 11.6 2.3 2.3 4.2-4.2"/></symbol>
+        <symbol id="i-return" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 1-2.4-5.7L20 7.5"/><path d="M20 3.5v4.5h-4.5"/></symbol>
+        <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.8" y="5.5" width="18.4" height="13" rx="2.2"/><path d="M2.8 10h18.4"/><path d="M6.5 14.5h4"/></symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5v-2a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+        <symbol id="i-mouse" viewBox="0 0 24 24"><rect x="6.2" y="2.5" width="11.6" height="19" rx="5.8"/><path d="M12 6.5v3.6"/></symbol>
+    </svg>
+
+    <a class="skip" href="#main">Bỏ qua điều hướng</a>
+
+    <main class="auth" id="main" tabindex="-1">
+        <section class="auth-visual" aria-label="Giới thiệu Chuột Tốt">
+            <img src="https://images.unsplash.com/photo-1613141411244-0e4ac259d217?auto=format&fit=crop&w=1200&h=1600&q=80" alt="Chuột gaming không dây đặt trên mặt bàn tối" width="1200" height="1600" fetchpriority="high">
+            <div class="auth-copy">
+                <a class="brand" href="index.html" aria-label="Chuột Tốt — về trang chủ">
+                    <span class="brand-mark"><svg class="i" aria-hidden="true"><use href="#i-mouse"/></svg></span>
+                    <span>Chuột Tốt<span class="brand-dot">.</span></span>
+                </a>
+                <p class="auth-kicker">Tài khoản thành viên</p>
+                <h1>Chuột đúng gu, lưu lại một chỗ.</h1>
+                <p class="auth-lead">Đăng nhập để giữ giỏ hàng giữa các thiết bị, xem lại đơn đã đặt và nhận ưu đãi dành riêng cho thành viên.</p>
+                <ul class="auth-meta">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Đồng bộ giỏ hàng</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg>Theo dõi giao hàng</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Bảo hành chính hãng</li>
+                </ul>
             </div>
-        </aside>
-        <section class="form-side" aria-labelledby="login-title">
-            <div class="toolbar"><span>Giao diện</span><button class="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg></button></div>
-            <div class="card">
-                <a class="back" href="index.html"><span aria-hidden="true">←</span> Quay lại cửa hàng</a>
-                <h2 class="welcome" id="login-title">Chào mừng trở lại</h2>
-                <p class="sub">Đăng nhập vào tài khoản Đồ Tốt để mua chuột không dây chính hãng.</p>
-                <div class="notice" role="status" aria-live="polite"></div>
+        </section>
+
+        <section class="auth-side" aria-labelledby="login-title">
+            <div class="auth-toolbar">
+                <a class="auth-toolbar-link" href="index.html"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Về trang chủ</a>
+                <div class="actions">
+                    <button class="icon-btn theme-toggle" type="button" aria-label="Chuyển sang giao diện tối" aria-pressed="false" title="Chuyển sang giao diện tối">
+                        <svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                        <svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                    </button>
+                    <a class="icon-btn" href="giohang.html" aria-label="Mở giỏ hàng" title="Mở giỏ hàng">
+                        <svg class="i" aria-hidden="true"><use href="#i-bag"/></svg>
+                        <span class="bag-count" data-empty="true">0</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="auth-card">
+                <h2 id="login-title">Chào mừng trở lại</h2>
+                <p class="auth-sub">Đăng nhập để tiếp tục với giỏ hàng và ưu đãi của bạn.</p>
+
+                <div class="notice" id="login-notice" role="status" aria-live="polite"></div>
+
                 <form id="login-form">
-                    <label class="field"><span class="field-label">Email hoặc số điện thoại</span><span class="input-wrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><input type="text" name="username" autocomplete="username" placeholder="ban@example.com" required></span></label>
-                    <label class="field"><span class="field-label">Mật khẩu</span><span class="input-wrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><input id="password" type="password" name="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required minlength="6"><button class="show-password" type="button" aria-label="Hiện mật khẩu">Hiện</button></span></label>
-                    <div class="form-options"><label class="remember"><input type="checkbox" name="remember"> Ghi nhớ đăng nhập</label><a class="forgot" href="#forgot">Quên mật khẩu?</a></div>
+                    <div class="field">
+                        <label class="field-label" for="email">Email</label>
+                        <div class="input-wrap">
+                            <svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="ban@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="field-label" for="password">Mật khẩu</label>
+                        <div class="input-wrap">
+                            <svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>
+                            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Ít nhất 6 ký tự" minlength="6" required>
+                            <button class="show-password" type="button" id="toggle-password" aria-pressed="false" aria-label="Hiện mật khẩu">Hiện</button>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <label class="checkbox"><input id="remember" name="remember" type="checkbox" checked>Ghi nhớ đăng nhập</label>
+                        <button class="linklike" type="button" id="forgot-btn">Quên mật khẩu?</button>
+                    </div>
+
                     <button class="submit" type="submit">Đăng nhập</button>
                 </form>
-                <div class="divider">hoặc tiếp tục với</div>
-                <button class="social" type="button">G&nbsp; Tiếp tục với Google</button>
-                <p class="signup">Chưa có tài khoản? <a href="#register">Tạo tài khoản</a></p>
-                <p class="terms">Bằng việc tiếp tục, bạn đồng ý với <a href="#terms">Điều khoản sử dụng</a> và <a href="#privacy">Chính sách bảo mật</a> của Đồ Tốt.</p>
+
+                <div class="divider" role="separator">hoặc</div>
+                <button class="social" type="button" id="google-btn">Tiếp tục với Google</button>
+
+                <p class="auth-foot">Chưa có tài khoản? <button class="linklike" type="button" id="create-btn">Tạo tài khoản</button></p>
+                <p class="auth-cart muted">Bạn đang có <a href="giohang.html"><b id="auth-cart-count">0</b> sản phẩm trong giỏ</a>.</p>
+                <p class="auth-terms">Bằng việc đăng nhập, bạn đồng ý với điều khoản sử dụng và chính sách bảo mật của Chuột Tốt.<br>Giao diện demo — chưa kết nối máy chủ xác thực.</p>
             </div>
         </section>
     </main>
+
+    <script src="assets/site.js"></script>
     <script>
-        const themeToggle = document.querySelector(".theme-toggle");
-        const savedTheme = localStorage.getItem("do-tot-theme");
-        if (savedTheme === "dark") document.documentElement.dataset.theme = "dark";
-        const updateThemeToggle = () => {
-            const isDark = document.documentElement.dataset.theme === "dark";
-            themeToggle.setAttribute("aria-pressed", String(isDark));
-            themeToggle.setAttribute("aria-label", isDark ? "Bật giao diện sáng" : "Bật giao diện tối");
-            themeToggle.title = isDark ? "Bật giao diện sáng" : "Bật giao diện tối";
-            document.querySelector('meta[name="theme-color"]').content = isDark ? "#111318" : "#fafafa";
-        };
-        updateThemeToggle();
-        themeToggle.addEventListener("click", () => {
-            const isDark = document.documentElement.dataset.theme !== "dark";
-            document.documentElement.dataset.theme = isDark ? "dark" : "light";
-            localStorage.setItem("do-tot-theme", isDark ? "dark" : "light");
-            updateThemeToggle();
-        });
-        document.querySelector(".show-password").addEventListener("click", (event) => {
-            const password = document.querySelector("#password");
-            const visible = password.type === "password";
-            password.type = visible ? "text" : "password";
-            event.currentTarget.textContent = visible ? "Ẩn" : "Hiện";
-            event.currentTarget.setAttribute("aria-label", visible ? "Ẩn mật khẩu" : "Hiện mật khẩu");
-        });
-        document.querySelector("#login-form").addEventListener("submit", (event) => {
-            event.preventDefault();
-            const notice = document.querySelector(".notice");
-            notice.textContent = "Thông tin đăng nhập đã sẵn sàng. Chức năng xác thực sẽ sớm được kết nối với máy chủ.";
-            notice.classList.add("visible");
-        });
+        (function () {
+            "use strict";
+
+            const shop = window.Shop;
+            const notice = document.querySelector("#login-notice");
+            const passwordInput = document.querySelector("#password");
+            const toggleButton = document.querySelector("#toggle-password");
+            const form = document.querySelector("#login-form");
+            const cartCount = document.querySelector("#auth-cart-count");
+
+            const showNotice = (message) => {
+                notice.textContent = message;
+                notice.dataset.visible = "true";
+            };
+
+            toggleButton.addEventListener("click", () => {
+                const show = passwordInput.type === "password";
+                passwordInput.type = show ? "text" : "password";
+                toggleButton.setAttribute("aria-pressed", String(show));
+                toggleButton.setAttribute("aria-label", show ? "Ẩn mật khẩu" : "Hiện mật khẩu");
+                toggleButton.textContent = show ? "Ẩn" : "Hiện";
+                passwordInput.focus();
+            });
+
+            form.addEventListener("submit", (event) => {
+                event.preventDefault();
+                showNotice("Thông tin đăng nhập đã sẵn sàng. Chức năng xác thực sẽ sớm được kết nối với máy chủ.");
+            });
+
+            document.querySelector("#forgot-btn").addEventListener("click", () => {
+                showNotice("Chức năng khôi phục mật khẩu sẽ sớm được kết nối với máy chủ.");
+            });
+
+            document.querySelector("#google-btn").addEventListener("click", () => {
+                showNotice("Đăng nhập bằng Google là bản demo — chưa kết nối tài khoản thật.");
+            });
+
+            document.querySelector("#create-btn").addEventListener("click", () => {
+                showNotice("Trang tạo tài khoản sẽ sớm được mở cùng hệ thống xác thực.");
+            });
+
+            const syncCartCount = () => {
+                cartCount.textContent = shop.cartCount();
+            };
+
+            document.addEventListener("shop:cartchange", syncCartCount);
+            syncCartCount();
+        })();
     </script>
 </body>
 </html>
